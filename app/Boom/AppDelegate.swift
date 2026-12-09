@@ -86,7 +86,7 @@ import MacAppKit
     }
 
     @objc private func openAbout() {
-        NSWorkspace.shared.open(URL(string: "https://apps.vlad.studio/boom")!)
+        NSWorkspace.shared.open(URL(string: "https://vlad.studio/mac-apps")!)
     }
 }
 
